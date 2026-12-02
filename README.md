@@ -8,6 +8,13 @@
 
 The provisional post-AI portfolio decision matrix is available in [`registry/POST_AI_PORTFOLIO_DECISIONS_2026-12-02.json`](registry/POST_AI_PORTFOLIO_DECISIONS_2026-12-02.json), with methodology and limitations in [`docs/POST_AI_PORTFOLIO_AUDIT_2026-12-02.md`](docs/POST_AI_PORTFOLIO_AUDIT_2026-12-02.md). Decisions are non-destructive and do not authorize repository merges or archival.
 
+## Source audit wave 2 — 2026-12-02
+
+A focused source/branch/PR/CI audit now covers seven strategic repositories: Financial OS, Pay System, System, Meta-OS, AGI NEXUS, SynergyNet and TURBO Linux. The audit records live branch/open-PR snapshots, selected PR evidence, CI failures and explicit limitations:
+- [Post-AI source audit — Wave 2](docs/POST_AI_SOURCE_AUDIT_WAVE2_2026-12-02.md)
+
+The machine-readable registry now records wave-2 evidence for these repositories. This is a partial audit, not a production-readiness certification; no repositories or branches were merged, deleted or archived.
+
 ## Branch ancestry and decision ledger — 2026-11-20
 
 Fresh GitHub `compare_commits(main, branch)` checks have been performed for **207 / 1,202 non-main branch refs** in the current incremental pass. The remaining 995 are explicitly pending; no inference is made for unchecked branches.
