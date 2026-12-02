@@ -1431,18 +1431,19 @@
       ],
       "dependencies": [],
       "risks": [
-        "main tree has only 21 entries and does not contain the terminal sinergy_financial_os runtime package; canonical implementation remains in open draft PR #33 (444 commits, 365 files, +39,241/-1)",
-        "settlement-recognition hardening PR #40 remains draft; its CI failed on Python 3.11 and 3.12",
-        "do not treat README architecture inventory as main-branch shipped runtime"
+        "main tree lacks the terminal sinergy_financial_os runtime package; canonical implementation remains in open Draft PR #33",
+        "PR #33 head 11e692e71a01bc50ea8e68cd04f8083844a0070d is currently reported mergeable=false; canonical-core-ci and distribution-available-capacity-v4 workflows failed; job logs unavailable in this pass",
+        "PR #40 remains Draft; its workflow jobs had runner_id=0 and zero executed steps per PR description, so Python 3.11/3.12 tests did not execute; do not describe this as assertion failures",
+        "PR #40 contract hardening does not yet authenticate settlement producer, independently verify receipts, bind event IDs, enforce idempotency, prove legal ownership, or authorize distributions"
       ],
       "default_branch": "main",
       "inventory_observed_at": "2026-11-20",
       "portfolio_decision": "KEEP",
       "post_ai_role": "economic system of record / payment / finance",
-      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_2026-12-02",
+      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_CI_LOG_CLARIFIED_2026-12-02",
       "observed_branch_count": 41,
       "observed_open_pr_count": 39,
-      "latest_ci_observed": "Financial OS contract tests: failed on 2026-11-25; DeFi Superprotocol tests failed 2026-11-27"
+      "latest_ci_observed": "PR #33 workflows failed (underlying job logs unavailable); PR #40 CI runner allocation failure, tests not executed"
     },
     {
       "name": "synergy_gguf_compress",
@@ -1835,18 +1836,17 @@
         "Shtenco/synergy_gllm_nexus"
       ],
       "risks": [
-        "runtime test suite currently failing despite successful Python compilation",
-        "main README describes target service supervisor architecture; this is not evidence of deployed isolated node or tested rollback in production",
-        "29 open PRs require integration/consolidation"
+        "PR #31 remains Draft and unmerged; 31-test suite passed before the additional bracket-in-string regression test was added",
+        "compatibility runtime is not an OS-enforced untrusted-worker sandbox; capability names are descriptive and no namespace/cgroup/seccomp isolation is established by this PR"
       ],
       "default_branch": "main",
       "inventory_observed_at": "2026-11-20",
       "portfolio_decision": "KEEP",
       "post_ai_role": "compute and runtime infrastructure",
-      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_2026-12-02",
+      "audit_status": "SOURCE_AUDIT_PARTIAL_PATCHED_PR31_CI_REVALIDATION_2026-12-02",
       "observed_branch_count": 34,
       "observed_open_pr_count": 29,
-      "latest_ci_observed": "Meta-OS Python runtime tests #8 failed on 2026-12-02 at Run Meta-OS tests; source compilation passed"
+      "latest_ci_observed": "PR #31 run #46952380072 passed compileall and pytest (31 passed) on commit e8076ac0387f824557b348a874f5557aa7cd4dc; a further bracket-in-string regression test was then added on commit 713e5a310c6a8ae229dba7a9026ad913cd19390d and awaits its own run"
     },
     {
       "name": "synergy_metachain",
@@ -2445,10 +2445,24 @@
       "inventory_observed_at": "2026-11-20",
       "portfolio_decision": "KEEP",
       "post_ai_role": "governance / contracts / architecture",
-      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_2026-12-02",
+      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_REGISTRY_MISMATCHES_IDENTIFIED_2026-12-02",
       "observed_branch_count": 62,
       "observed_open_pr_count": 50,
-      "latest_ci_observed": "Federation Maturity Gate #120 failed on 2026-12-01 at Verify federation registries"
+      "latest_ci_observed": "Federation Maturity Gate #120 failed after stale hard-coded counts were removed; registry set/counter/security-status mismatches remain",
+      "canonical_owner_inventory_count": 115,
+      "internal_owner_inventory_count": 92,
+      "interface_registry_count": 77,
+      "contract_registry_count": 39,
+      "interface_integrated_count": 41,
+      "interface_non_integrated_count": 36,
+      "federation_backlog_entries": 33,
+      "unresolved_federation_registry_mismatches": [
+        "backlog missing four non-integrated repositories: shtenco_multi_threaded_trading_robot_with_machine_learning_python, synergy_hierarchical_cognitive_memory_architecture, synergy_long_term_harness, synergy_turbo_linux",
+        "backlog contains stale name multi_threaded_trading_robot_with_machine_learning_python instead of shtenco_multi_threaded_trading_robot_with_machine_learning_python",
+        "backlog counters claim 42 integrated / 33 non-integrated but interface registry shows 41 integrated / 36 non-integrated",
+        "five unresolved federation-promotion security blockers but only three SECURITY_BLOCKED interface statuses; exceptions are synergy_ai_trade_terminal (EXTERNAL_RUNTIME_PENDING) and synergy_hierarchical_cognitive_memory_architecture (ARCHITECTURAL_ONLY)",
+        "internal owner inventory is 92 records dated 2026-11-20; canonical umbrella inventory is 115, and current gate does not cross-check freshness"
+      ]
     },
     {
       "name": "synergy_trademux",
@@ -3089,6 +3103,6 @@
     "branch_inventory_report": "docs/BRANCH_INVENTORY_2026-11-20.md",
     "note": "Branch inventory is stale/incomplete for the 23 newly registered repositories and must be refreshed; prior 1,294-ref snapshot belongs to 92-repository inventory."
   },
-  "audit_wave_2_observed_at": "2026-12-02T18:58:00Z",
+  "audit_wave_2_observed_at": "2026-12-02T19:30:00Z",
   "audit_wave_2_note": "Partial source/CI triage of seven strategic repositories; evidence and limitations recorded in docs/POST_AI_SOURCE_AUDIT_WAVE2_2026-12-02.md. Counts are live GitHub snapshots, not stable totals."
 }
