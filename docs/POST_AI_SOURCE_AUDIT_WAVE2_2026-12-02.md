@@ -234,3 +234,49 @@ PRs: https://github.com/Shtenco/synergy_financial_os/pull/33 · https://github.c
 - The federation maturity gate passed on head `b1dca1372f85b31ac8cf4ba1507fd98185bab936` (run #46953095730); the federation security gate also passed on that head (run #46953095500).
 - A separate typed-contract workflow on an earlier intermediate commit failed because the test dynamically loaded a Pydantic model without registering the module in `sys.modules`. The test loader was corrected on the branch; a fresh typed-contract workflow is running on the new head and must be checked before the PR is described as fully green.
 - The 115-owner canonical inventory is still not yet synchronized into `synergy_system/registry/SYNERGY_REPOSITORIES.json`; that file remains a separate stale 92-owner snapshot. The 77 interface registry is intentionally a different scope and must not be inflated to 115 just to match owner repository count.
+
+
+## Follow-up verification — 2026-12-02 20:50 UTC
+
+This addendum supersedes earlier CI observations where newer run evidence is available. All conclusions remain commit-scoped.
+
+### System PR #57 — three federation checks green
+
+Current PR head: `5409e88c23c485c7d2619f5384323184f9539326` (branch `feat/synergy-112-associative-expansion-2026-11-24`).
+
+On this exact head, the following workflows completed successfully:
+- Federation Maturity Gate, run `46954866528`; job `maturity-gate`: registry verification and security-blocker verification both succeeded.
+- Federation Security Gate, run `46954879150`; job `security-gate`: unresolved security-blocker enforcement succeeded.
+- Typed Contracts, run `46954878902`; registry/graph validation, architecture invariants, schemas and typed trace all succeeded.
+
+This supersedes the earlier intermediate-commit note that typed-contract validation was still pending. PR #57 remains Draft/Open/unmerged. Its successful CI does not update `main`: current `main` remains `455160ee87f08380c3a95ed022b8bbe69e7ec55a`. The owner inventory mismatch also remains: canonical `Shtenco/synergy/registry/repos.json` has 115 owner repositories, while the System owner registry is a separate stale 92-record snapshot. The 77-interface registry is a distinct scope and must not be forced to 115.
+
+### Meta-OS PR #31 — runtime test suite green
+
+Current PR head: `713e5a310c6a8ae229dba7a9026ad913cd19390d`. Run `46952535408` (push) and run `46952553560` (pull request) both completed successfully. The job step summaries confirm successful compile and test steps. The PR's validation record reports **32 passed**. PR #31 remains Draft/Open/unmerged; repository `main` remains `cf3d18ca533ca9824794ad48e208b41b0fdf4475`.
+
+This does not close the broader Meta-OS security gate. PR #32 remains a separate Draft security-hardening change and documents the lack of signed manifests, measured attestation, kernel-enforced isolation, race-free artifact handoff, health-gated supervision and production rollback. Do not infer that PR #31's tests establish production sandboxing.
+
+### Financial OS — promotion remains blocked
+
+Current `main`: `ee8a965a034d84e98e524e62e1ba74d43b2003dc`.
+- PR #33 remains Draft/Open, 444 commits, 365 changed files, +39,241/-1, and GitHub reports `mergeable=false`. The canonicalization surface is too large and not mergeable at this snapshot; do not merge or treat it as a single reviewed promotion unit.
+- PR #40 remains Draft/Open and GitHub reports `mergeable=true`, but its Python 3.11/3.12 workflows are failed. The PR's own validation statement says the jobs ended before runner allocation (`runner_id=0`, zero executed steps); therefore those compile/tests did not execute. Its stricter settlement-recognition contract is useful but does not authenticate the settlement producer, independently verify external receipts, bind event IDs, enforce idempotency or establish legal ownership.
+- The latest observed Financial OS contract and DeFi runs remain failed (2026-11-25 and 2026-11-27). The job-log download endpoint returned storage-level 404 in this pass, so the precise underlying failure was not established.
+
+### Payment System and NEXUS — no new green evidence
+
+Current `main` snapshots: Pay System `d9a05854d3ca38f838c835c56fa5189b536da5a0`; NEXUS `997dbe4934f3f114a36d34bc2b0a719eae1f6a6f`.
+- Pay System CI and Solidity runs on branch `federation-v3-domain-expansion` remain failed (2026-11-20). PR #24 is a documentation-only audit of findings F-064–F-140; its 65 scenarios are specifications, not executed regression tests. No provider sandbox or live settlement evidence was produced by that audit.
+- NEXUS BIP39 Engine and contract-security workflows on `exp/bip39-question-answer-v1` remain failed (2026-11-29). Job-log retrieval was unavailable; no specific test failure is asserted here. Keep inference non-authoritative until the checks pass and model/data provenance is reproducible.
+
+### Evidence retrieval limitation
+
+GitHub's job-step summaries were available for the successful System and Meta-OS runs. For the older failed jobs, the workflow job-log endpoint returned storage-level `BlobNotFound` (404), so this pass records workflow/job conclusions but does not invent root causes. No code, branch, PR state, deployment or financial state was changed during this follow-up.
+
+### Updated next gates
+
+1. Review PR #57's exact registry diff and decide whether to sync the separate 92-owner registry to the canonical 115-owner inventory; preserve the distinct 77-interface scope.
+2. Review Meta-OS PR #31's code and 32-test suite, then separately resolve PR #32's cryptographic trust and OS-isolation blockers before any production claim.
+3. Split Financial OS PR #33 into reviewable canonical slices or otherwise resolve its mergeability and executed CI; re-run PR #40 tests on actual runners.
+4. Retrieve or re-run Pay System and NEXUS failures with retained logs; require exact SHA, executed tests and provider/provenance evidence before maturity upgrades.
