@@ -1,0 +1,2713 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-02",
+  "owner": "Shtenco",
+  "live_inventory_count": 115,
+  "prior_registry_count": 92,
+  "newly_registered_count": 23,
+  "inventory_method": "GitHub repository search user:Shtenco, page 1 and page 2, deduplicated by repository name",
+  "status": "INITIAL_TRIAGE_NOT_COMPLETE_SOURCE_AUDIT",
+  "decision_semantics": {
+    "KEEP": "Preserve as distinct strategic or canonical capability; does not imply production readiness.",
+    "MERGE-CANDIDATE": "Review overlap and define one authority/contract; no repository merge is authorized.",
+    "RESEARCH-ONLY": "Retain as research/benchmark until independently replicated or converted into a demanded product.",
+    "ARCHIVE-CANDIDATE": "Review activity, dependants, tags, PRs, releases and unique assets before any archival action."
+  },
+  "counts": {
+    "MERGE-CANDIDATE": 55,
+    "RESEARCH-ONLY": 17,
+    "KEEP": 40,
+    "ARCHIVE-CANDIDATE": 3
+  },
+  "limitations": [
+    "The 92 prior entries were carried forward from the 2026-11-20 registry and have not all received a fresh source-code audit in this pass.",
+    "The 23 missing repositories were added after README triage; source code, full dependency graph, branch ancestry, PR stacks and CI were not exhaustively audited for all 23.",
+    "README statements and historical artifacts are not proof of runtime behavior, production readiness, benchmark validity or scientific correctness.",
+    "All decisions are provisional and non-destructive. No repository was deleted, archived, merged or had branches removed."
+  ],
+  "repositories": [
+    {
+      "name": "3D_bars_market_structure",
+      "full_name": "Shtenco/3D_bars_market_structure",
+      "url": "https://github.com/Shtenco/3D_bars_market_structure",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "computer_vision_trading_metatrader_5",
+      "full_name": "Shtenco/computer_vision_trading_metatrader_5",
+      "url": "https://github.com/Shtenco/computer_vision_trading_metatrader_5",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_midas_ai",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "cross_forex_arbitrage_trading_metatrader_5",
+      "full_name": "Shtenco/cross_forex_arbitrage_trading_metatrader_5",
+      "url": "https://github.com/Shtenco/cross_forex_arbitrage_trading_metatrader_5",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "dlp_solver",
+      "full_name": "Shtenco/dlp_solver",
+      "url": "https://github.com/Shtenco/dlp_solver",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "science-research",
+      "node_type": "research",
+      "maturity": "ACTIVE_EXPERIMENTAL",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "research track; evidence and replication gates",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "scientific-research",
+        "evidence"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "global_liquidity_dataminer",
+      "full_name": "Shtenco/global_liquidity_dataminer",
+      "url": "https://github.com/Shtenco/global_liquidity_dataminer",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "midas_lite",
+      "full_name": "Shtenco/midas_lite",
+      "url": "https://github.com/Shtenco/midas_lite",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "midas"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "print_money_synergychain",
+      "full_name": "Shtenco/print_money_synergychain",
+      "url": "https://github.com/Shtenco/print_money_synergychain",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "quantum-trading_metatrader5",
+      "full_name": "Shtenco/quantum-trading_metatrader5",
+      "url": "https://github.com/Shtenco/quantum-trading_metatrader5",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "shtenco_micro_ai",
+      "full_name": "Shtenco/shtenco_micro_ai",
+      "url": "https://github.com/Shtenco/shtenco_micro_ai",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "local-ai-inference-runtime",
+      "maturity": "RND_CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "local-model-inference",
+        "MNN-runtime",
+        "INT4-model-download",
+        "benchmarking"
+      ],
+      "dependencies": [],
+      "risks": [
+        "model weights are external and not stored in Git",
+        "main inference workflow failed on the inspected main SHA; log cause unavailable",
+        "no device-specific throughput or accuracy qualification established"
+      ]
+    },
+    {
+      "name": "shtenco_multi_threaded_trading_robot_with_machine_learning_python",
+      "full_name": "Shtenco/shtenco_multi_threaded_trading_robot_with_machine_learning_python",
+      "url": "https://github.com/Shtenco/shtenco_multi_threaded_trading_robot_with_machine_learning_python",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "shtenco.github.io",
+      "full_name": "Shtenco/shtenco.github.io",
+      "url": "https://github.com/Shtenco/shtenco.github.io",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "presentation",
+      "node_type": "presentation",
+      "maturity": "PRESENTATION_CANDIDATE",
+      "portfolio_decision": "ARCHIVE-CANDIDATE",
+      "post_ai_role": "presentation artifact; retain source history, reassess active demand",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "public-presentation",
+        "navigation"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "shtencoauantai.github.io",
+      "full_name": "Shtenco/shtencoauantai.github.io",
+      "url": "https://github.com/Shtenco/shtencoauantai.github.io",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "presentation",
+      "node_type": "presentation",
+      "maturity": "PRESENTATION_CANDIDATE",
+      "portfolio_decision": "ARCHIVE-CANDIDATE",
+      "post_ai_role": "presentation artifact; retain source history, reassess active demand",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "public-presentation",
+        "navigation"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "sinergy_app",
+      "full_name": "Shtenco/sinergy_app",
+      "url": "https://github.com/Shtenco/sinergy_app",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "client-ui",
+        "control-plane"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_apps",
+        "Shtenco/synergy_app",
+        "Shtenco/sinergy_super_app",
+        "Shtenco/synergy_messenger",
+        "Shtenco/synergy_meta_os",
+        "Shtenco/synergy_financial_os",
+        "Shtenco/synergy_pay_system"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "sinergy_super_app",
+      "full_name": "Shtenco/sinergy_super_app",
+      "url": "https://github.com/Shtenco/sinergy_super_app",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "application",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "client-ui",
+        "control-plane"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "swap_arbitrage_metatrader_5",
+      "full_name": "Shtenco/swap_arbitrage_metatrader_5",
+      "url": "https://github.com/Shtenco/swap_arbitrage_metatrader_5",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synegy_ai_compress",
+      "full_name": "Shtenco/synegy_ai_compress",
+      "url": "https://github.com/Shtenco/synegy_ai_compress",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os",
+        "compression"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergistic_economics",
+      "full_name": "Shtenco/synergistic_economics",
+      "url": "https://github.com/Shtenco/synergistic_economics",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "economic-simulation",
+      "maturity": "RND_SIMULATION",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "stock-flow-consistent-model",
+        "cellular-coordination",
+        "physical-financial-balance",
+        "economic-simulation"
+      ],
+      "dependencies": [],
+      "risks": [
+        "preliminary simulation results require independent replication and calibration"
+      ]
+    },
+    {
+      "name": "synergy",
+      "full_name": "Shtenco/synergy",
+      "url": "https://github.com/Shtenco/synergy",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "architecture-governance",
+      "node_type": "architecture-registry",
+      "maturity": "ARCHITECTURAL_MASTER",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "governance / contracts / architecture",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "registry",
+        "federation",
+        "architecture",
+        "governance"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_2chain_qe",
+      "full_name": "Shtenco/synergy_2chain_qe",
+      "url": "https://github.com/Shtenco/synergy_2chain_qe",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "RND_CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_adaptive_engine",
+      "full_name": "Shtenco/synergy_adaptive_engine",
+      "url": "https://github.com/Shtenco/synergy_adaptive_engine",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "regime-adaptation"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_midas_ai",
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_quantlab",
+        "Shtenco/synergy_riskguard",
+        "Shtenco/synergy_ai_investment_committee"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_agent_factory",
+      "full_name": "Shtenco/synergy_agent_factory",
+      "url": "https://github.com/Shtenco/synergy_agent_factory",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agent-work-marketplace-runtime",
+      "maturity": "CANDIDATE_RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "Substantive runtime; live marketplace operation remains gated and needs end-to-end production checks.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "marketplace-bidding",
+        "agent-execution",
+        "redis-queue",
+        "financial-ledger",
+        "reconciliation",
+        "recovery"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Substantive runtime; live marketplace operation remains gated and needs end-to-end production checks."
+      ]
+    },
+    {
+      "name": "synergy_agent_long_term_memory",
+      "full_name": "Shtenco/synergy_agent_long_term_memory",
+      "url": "https://github.com/Shtenco/synergy_agent_long_term_memory",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "memory-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "README-only on main; compare with other memory projects before consolidation.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "agent-memory",
+        "long-term-memory"
+      ],
+      "dependencies": [],
+      "risks": [
+        "README-only on main; compare with other memory projects before consolidation."
+      ]
+    },
+    {
+      "name": "synergy_agentic_ai_economy",
+      "full_name": "Shtenco/synergy_agentic_ai_economy",
+      "url": "https://github.com/Shtenco/synergy_agentic_ai_economy",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "RND_SIMULATION",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_agi_autopilot",
+      "full_name": "Shtenco/synergy_agi_autopilot",
+      "url": "https://github.com/Shtenco/synergy_agi_autopilot",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_agi_nexus",
+        "Shtenco/synergy_agentic_ai_economy",
+        "Shtenco/synergy_ai_coder",
+        "Shtenco/synergy_meta_os",
+        "Shtenco/synergy_system",
+        "Shtenco/dlp_solver"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_agi_nexus",
+      "full_name": "Shtenco/synergy_agi_nexus",
+      "url": "https://github.com/Shtenco/synergy_agi_nexus",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration",
+        "nexus"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_agi_olga",
+        "Shtenco/synergy_nexus_science_agent",
+        "Shtenco/synergy_financial_os",
+        "Shtenco/synergy_chain",
+        "Shtenco/synergy_gllm_nexus"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_agi_olga",
+      "full_name": "Shtenco/synergy_agi_olga",
+      "url": "https://github.com/Shtenco/synergy_agi_olga",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_gllm_nexus"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_agi_trader",
+      "full_name": "Shtenco/synergy_agi_trader",
+      "url": "https://github.com/Shtenco/synergy_agi_trader",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_ai_blockchain",
+      "full_name": "Shtenco/synergy_ai_blockchain",
+      "url": "https://github.com/Shtenco/synergy_ai_blockchain",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "blockchain-protocol",
+      "node_type": "protocol-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "ledger / token protocol; one canonical authority per economic fact",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "smart-contracts",
+        "protocol",
+        "chain-runtime"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_agi_olga",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_ai_browser-",
+      "full_name": "Shtenco/synergy_ai_browser-",
+      "url": "https://github.com/Shtenco/synergy_ai_browser-",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "browser-tool",
+      "maturity": "CANDIDATE_RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "Keep as constrained browser execution primitive; not a full autonomous browser agent.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "playwright",
+        "bounded-actions",
+        "evidence-capture",
+        "source-validation"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Keep as constrained browser execution primitive; not a full autonomous browser agent."
+      ]
+    },
+    {
+      "name": "synergy_ai_coder",
+      "full_name": "Shtenco/synergy_ai_coder",
+      "url": "https://github.com/Shtenco/synergy_ai_coder",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_agi_nexus"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_ai_company",
+      "full_name": "Shtenco/synergy_ai_company",
+      "url": "https://github.com/Shtenco/synergy_ai_company",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_agi_nexus",
+        "Shtenco/synergy_agentic_ai_economy",
+        "Shtenco/synergy_agi_autopilot",
+        "Shtenco/synergy_financial_os",
+        "Shtenco/synergy_system",
+        "Shtenco/dlp_solver"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_ai_economic",
+      "full_name": "Shtenco/synergy_ai_economic",
+      "url": "https://github.com/Shtenco/synergy_ai_economic",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "economic-model-documentation",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model-documentation",
+        "scenario-visualization"
+      ],
+      "dependencies": [],
+      "risks": [
+        "no executable model in current main"
+      ]
+    },
+    {
+      "name": "synergy_ai_financial_system",
+      "full_name": "Shtenco/synergy_ai_financial_system",
+      "url": "https://github.com/Shtenco/synergy_ai_financial_system",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "RND_LOCAL_TESTING",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_financial_os",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_ai_investment_committee",
+      "full_name": "Shtenco/synergy_ai_investment_committee",
+      "url": "https://github.com/Shtenco/synergy_ai_investment_committee",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "portfolio-governance"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_ai_language",
+      "full_name": "Shtenco/synergy_ai_language",
+      "url": "https://github.com/Shtenco/synergy_ai_language",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_ai_llm_rwkv",
+      "full_name": "Shtenco/synergy_ai_llm_rwkv",
+      "url": "https://github.com/Shtenco/synergy_ai_llm_rwkv",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "model-compression-research",
+      "maturity": "RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "model-weights",
+        "checkpoint-provenance",
+        "quantization-research"
+      ],
+      "dependencies": [],
+      "risks": [
+        "mainline does not establish full inference or quality-preserving compression"
+      ]
+    },
+    {
+      "name": "synergy_ai_trade_terminal",
+      "full_name": "Shtenco/synergy_ai_trade_terminal",
+      "url": "https://github.com/Shtenco/synergy_ai_trade_terminal",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_midas_ai",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_ai_workspace",
+      "full_name": "Shtenco/synergy_ai_workspace",
+      "url": "https://github.com/Shtenco/synergy_ai_workspace",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "desktop-workspace-research",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "local-workspace-design",
+        "task-lead-finance-ui"
+      ],
+      "dependencies": [],
+      "risks": [
+        "current main contains README only; desktop release and GUI E2E not confirmed"
+      ]
+    },
+    {
+      "name": "synergy_algotrading_graph_system",
+      "full_name": "Shtenco/synergy_algotrading_graph_system",
+      "url": "https://github.com/Shtenco/synergy_algotrading_graph_system",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_app",
+      "full_name": "Shtenco/synergy_app",
+      "url": "https://github.com/Shtenco/synergy_app",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "application",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "client-ui",
+        "control-plane"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_app_family",
+      "full_name": "Shtenco/synergy_app_family",
+      "url": "https://github.com/Shtenco/synergy_app_family",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "client-ui",
+        "control-plane"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_apps"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_apps",
+      "full_name": "Shtenco/synergy_apps",
+      "url": "https://github.com/Shtenco/synergy_apps",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "application",
+      "maturity": "ARCHITECTURAL_MASTER",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "client-ui",
+        "control-plane"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_app",
+        "Shtenco/sinergy_app",
+        "Shtenco/sinergy_super_app",
+        "Shtenco/synergy_app_family",
+        "Shtenco/synergy_messenger",
+        "Shtenco/dlp_solver"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_binary_quantum_theory",
+      "full_name": "Shtenco/synergy_binary_quantum_theory",
+      "url": "https://github.com/Shtenco/synergy_binary_quantum_theory",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "science-research",
+      "node_type": "research",
+      "maturity": "ACTIVE_EXPERIMENTAL",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "research track; evidence and replication gates",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "scientific-research",
+        "evidence"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_blochain_budget",
+      "full_name": "Shtenco/synergy_blochain_budget",
+      "url": "https://github.com/Shtenco/synergy_blochain_budget",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_cashero",
+      "full_name": "Shtenco/synergy_cashero",
+      "url": "https://github.com/Shtenco/synergy_cashero",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "SECURITY_BLOCKED",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system"
+      ],
+      "risks": [
+        "committed-credential-indicators",
+        "deployment-blocked"
+      ]
+    },
+    {
+      "name": "synergy_chain",
+      "full_name": "Shtenco/synergy_chain",
+      "url": "https://github.com/Shtenco/synergy_chain",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "blockchain-protocol",
+      "node_type": "protocol-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "ledger / token protocol; one canonical authority per economic fact",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "smart-contracts",
+        "protocol",
+        "chain-runtime"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_chain_print_money",
+      "full_name": "Shtenco/synergy_chain_print_money",
+      "url": "https://github.com/Shtenco/synergy_chain_print_money",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_ai_blockchain"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_cold_nuclear",
+      "full_name": "Shtenco/synergy_cold_nuclear",
+      "url": "https://github.com/Shtenco/synergy_cold_nuclear",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "research-other",
+      "node_type": "research",
+      "maturity": "RND_SCIENCE",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "research track; evidence and replication gates",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "research"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_complex_matrix_multiplication",
+      "full_name": "Shtenco/synergy_complex_matrix_multiplication",
+      "url": "https://github.com/Shtenco/synergy_complex_matrix_multiplication",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-runtime",
+      "maturity": "ACTIVE_EXPERIMENTAL",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_computing_topology",
+      "full_name": "Shtenco/synergy_computing_topology",
+      "url": "https://github.com/Shtenco/synergy_computing_topology",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-runtime",
+      "maturity": "ACTIVE_EXPERIMENTAL",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_crypto_pump",
+      "full_name": "Shtenco/synergy_crypto_pump",
+      "url": "https://github.com/Shtenco/synergy_crypto_pump",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_eml_math",
+      "full_name": "Shtenco/synergy_eml_math",
+      "url": "https://github.com/Shtenco/synergy_eml_math",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "science-research",
+      "node_type": "canonical-mathematical-research",
+      "maturity": "CANDIDATE_RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "Canonical EML home; distinguish proof, identity, bounded search, heuristic and empirical evidence.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "factorization-research",
+        "formal-experiments",
+        "reproducibility"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Canonical EML home; distinguish proof, identity, bounded search, heuristic and empirical evidence."
+      ]
+    },
+    {
+      "name": "synergy_epstein_network",
+      "full_name": "Shtenco/synergy_epstein_network",
+      "url": "https://github.com/Shtenco/synergy_epstein_network",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "graph-research",
+      "node_type": "research",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "research track; evidence and replication gates",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "graph",
+        "provenance",
+        "research"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_megaproject",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_eurasian",
+      "full_name": "Shtenco/synergy_eurasian",
+      "url": "https://github.com/Shtenco/synergy_eurasian",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "MODEL_SPEC_READY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_financial_os",
+      "full_name": "Shtenco/synergy_financial_os",
+      "url": "https://github.com/Shtenco/synergy_financial_os",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "RND_FEDERATION",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_gguf_compress",
+      "full_name": "Shtenco/synergy_gguf_compress",
+      "url": "https://github.com/Shtenco/synergy_gguf_compress",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os",
+        "compression"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_meta_os"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_gllm_nexus",
+      "full_name": "Shtenco/synergy_gllm_nexus",
+      "url": "https://github.com/Shtenco/synergy_gllm_nexus",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration",
+        "nexus"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_agi_nexus",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_graph_print_money",
+      "full_name": "Shtenco/synergy_graph_print_money",
+      "url": "https://github.com/Shtenco/synergy_graph_print_money",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_ai_blockchain",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_hierarchical_cognitive_memory_architecture",
+      "full_name": "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
+      "url": "https://github.com/Shtenco/synergy_hierarchical_cognitive_memory_architecture",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "memory-system",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "hierarchical-cognitive-memory",
+        "dynamic-context-planning",
+        "lexical-and-vector-retrieval",
+        "content-addressed-provenance",
+        "read-only-repository-ingestion"
+      ],
+      "dependencies": [],
+      "risks": [
+        "No authenticated API boundary; local development adapter only",
+        "Repository ingestion does not reject symlink files before reading",
+        "Current sources index is keyed by URI rather than repository namespace; provenance collision risk",
+        "No cross-repository memory contract or E2E integration is registered"
+      ]
+    },
+    {
+      "name": "synergy_lead_search_engline",
+      "full_name": "Shtenco/synergy_lead_search_engline",
+      "url": "https://github.com/Shtenco/synergy_lead_search_engline",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "search-growth",
+      "node_type": "lead-discovery-module",
+      "maturity": "RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "distribution and discovery capability; validate demand and unique data",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "search",
+        "lead-discovery",
+        "hardnav",
+        "triangular-economy"
+      ],
+      "dependencies": [],
+      "risks": [
+        "offline candidate only; no external crawling, production CRM dispatch or deployed service verified"
+      ]
+    },
+    {
+      "name": "synergy_long_term_harness",
+      "full_name": "Shtenco/synergy_long_term_harness",
+      "url": "https://github.com/Shtenco/synergy_long_term_harness",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "long-horizon-agent-harness-design",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "long-horizon-agent-evaluation-design",
+        "memory-harness-design",
+        "provider-routing-research"
+      ],
+      "dependencies": [],
+      "risks": [
+        "main contains README only",
+        "implementation is present on non-main branches and must not be treated as main runtime",
+        "draft implementation PR CI failed; production execution not established"
+      ]
+    },
+    {
+      "name": "synergy_maps",
+      "full_name": "Shtenco/synergy_maps",
+      "url": "https://github.com/Shtenco/synergy_maps",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "maps-concept",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "maps-concept"
+      ],
+      "dependencies": [],
+      "risks": [
+        "no executable implementation in current main"
+      ]
+    },
+    {
+      "name": "synergy_market_graph",
+      "full_name": "Shtenco/synergy_market_graph",
+      "url": "https://github.com/Shtenco/synergy_market_graph",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "fair-value-graph"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_market_maker",
+      "full_name": "Shtenco/synergy_market_maker",
+      "url": "https://github.com/Shtenco/synergy_market_maker",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "market-making"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_marketvision",
+      "full_name": "Shtenco/synergy_marketvision",
+      "url": "https://github.com/Shtenco/synergy_marketvision",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "market-feature-cube"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_matrix_sota",
+      "full_name": "Shtenco/synergy_matrix_sota",
+      "url": "https://github.com/Shtenco/synergy_matrix_sota",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os"
+      ],
+      "dependencies": [],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_megaproject",
+      "full_name": "Shtenco/synergy_megaproject",
+      "url": "https://github.com/Shtenco/synergy_megaproject",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "research-strategy",
+      "node_type": "research",
+      "maturity": "ACTIVE_RESEARCH",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "research track; evidence and replication gates",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "strategic-research",
+        "graph"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_messenger",
+      "full_name": "Shtenco/synergy_messenger",
+      "url": "https://github.com/Shtenco/synergy_messenger",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "application",
+      "maturity": "HARDENED_ALPHA",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "client-ui",
+        "control-plane",
+        "messaging"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_meta_api",
+      "full_name": "Shtenco/synergy_meta_api",
+      "url": "https://github.com/Shtenco/synergy_meta_api",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "api-gateway-research",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "network and protocol infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "api-catalogue-design",
+        "mcp-gateway-research",
+        "policy-bound-tool-execution"
+      ],
+      "dependencies": [],
+      "risks": [
+        "branch-only prototype; no production multi-tenant authorization or deployed gateway proven"
+      ]
+    },
+    {
+      "name": "synergy_meta_os",
+      "full_name": "Shtenco/synergy_meta_os",
+      "url": "https://github.com/Shtenco/synergy_meta_os",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_turbo_linux",
+        "Shtenco/synergy_net",
+        "Shtenco/synergy_gllm_nexus"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_metachain",
+      "full_name": "Shtenco/synergy_metachain",
+      "url": "https://github.com/Shtenco/synergy_metachain",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "blockchain-protocol",
+      "node_type": "protocol-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "ledger / token protocol; one canonical authority per economic fact",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "smart-contracts",
+        "protocol",
+        "chain-runtime"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_metaverse",
+      "full_name": "Shtenco/synergy_metaverse",
+      "url": "https://github.com/Shtenco/synergy_metaverse",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "apps-interface",
+      "node_type": "metaverse-concept",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "application surface; keep only demand-backed differentiators",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "metaverse-concept"
+      ],
+      "dependencies": [],
+      "risks": [
+        "no executable implementation in current main"
+      ]
+    },
+    {
+      "name": "synergy_midas_ai",
+      "full_name": "Shtenco/synergy_midas_ai",
+      "url": "https://github.com/Shtenco/synergy_midas_ai",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "midas"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_financial_os",
+        "Shtenco/synergy_midas_ai_trading_system",
+        "Shtenco/midas_lite",
+        "Shtenco/synergy_ai_trade_terminal",
+        "Shtenco/synergy_algotrading_graph_system",
+        "Shtenco/3D_bars_market_structure",
+        "Shtenco/computer_vision_trading_metatrader_5",
+        "Shtenco/cross_forex_arbitrage_trading_metatrader_5",
+        "Shtenco/swap_arbitrage_metatrader_5",
+        "Shtenco/global_liquidity_dataminer",
+        "Shtenco/shtenco_multi_threaded_trading_robot_with_machine_learning_python",
+        "Shtenco/quantum-trading_metatrader5"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_midas_ai_trading_system",
+      "full_name": "Shtenco/synergy_midas_ai_trading_system",
+      "url": "https://github.com/Shtenco/synergy_midas_ai_trading_system",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "LEGACY_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "midas"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_midas_institutional",
+      "full_name": "Shtenco/synergy_midas_institutional",
+      "url": "https://github.com/Shtenco/synergy_midas_institutional",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "midas"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_motherboard_xpu_xml",
+      "full_name": "Shtenco/synergy_motherboard_xpu_xml",
+      "url": "https://github.com/Shtenco/synergy_motherboard_xpu_xml",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_meta_os",
+        "Shtenco/synergy_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_net",
+      "full_name": "Shtenco/synergy_net",
+      "url": "https://github.com/Shtenco/synergy_net",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "protocol-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "network and protocol infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "networking",
+        "secure-transport",
+        "protocol"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system",
+        "Shtenco/synegy_ai_compress",
+        "Shtenco/synergy_meta_os",
+        "Shtenco/synergy_turbo_linux"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_nexus_science_agent",
+      "full_name": "Shtenco/synergy_nexus_science_agent",
+      "url": "https://github.com/Shtenco/synergy_nexus_science_agent",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "agentic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "AI capability modules; consolidate overlapping surfaces, retain unique implementations",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "agents",
+        "reasoning",
+        "orchestration",
+        "nexus"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_agi_nexus",
+        "Shtenco/synergy_cold_nuclear"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_pay_system",
+      "full_name": "Shtenco/synergy_pay_system",
+      "url": "https://github.com/Shtenco/synergy_pay_system",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow",
+        "payments"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_post_quantum_radio",
+      "full_name": "Shtenco/synergy_post_quantum_radio",
+      "url": "https://github.com/Shtenco/synergy_post_quantum_radio",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "network and protocol infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "networking",
+        "secure-transport",
+        "protocol"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_meta_os"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_project",
+      "full_name": "Shtenco/synergy_project",
+      "url": "https://github.com/Shtenco/synergy_project",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "architecture-governance",
+      "node_type": "architecture-registry",
+      "maturity": "RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "governance / contracts / architecture",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "registry",
+        "federation",
+        "architecture",
+        "governance"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_pay_system",
+        "Shtenco/synergy_algotrading_graph_system"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_qe",
+      "full_name": "Shtenco/synergy_qe",
+      "url": "https://github.com/Shtenco/synergy_qe",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_qr_compress",
+      "full_name": "Shtenco/synergy_qr_compress",
+      "url": "https://github.com/Shtenco/synergy_qr_compress",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-runtime",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os",
+        "compression"
+      ],
+      "dependencies": [
+        "Shtenco/synegy_ai_compress"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_quantlab",
+      "full_name": "Shtenco/synergy_quantlab",
+      "url": "https://github.com/Shtenco/synergy_quantlab",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "validation-lab",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "benchmark-validation"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_relative_value",
+      "full_name": "Shtenco/synergy_relative_value",
+      "url": "https://github.com/Shtenco/synergy_relative_value",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_riskguard",
+      "full_name": "Shtenco/synergy_riskguard",
+      "url": "https://github.com/Shtenco/synergy_riskguard",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "risk-gating"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_midas_ai",
+        "Shtenco/synergy_system",
+        "Shtenco/synergy_quantlab",
+        "Shtenco/synergy_trademux",
+        "Shtenco/synergy_financial_os"
+      ],
+      "risks": []
+    },
+    {
+      "name": "synergy_search_engline",
+      "full_name": "Shtenco/synergy_search_engline",
+      "url": "https://github.com/Shtenco/synergy_search_engline",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "hardnav",
+        "triangular-economy",
+        "canonical-dividend-simulation"
+      ],
+      "dependencies": [],
+      "risks": [
+        "simulation-only; independent external opportunity and live execution are not verified",
+        "no CI workflow or automated test suite found in main"
+      ]
+    },
+    {
+      "name": "synergy_shhts",
+      "full_name": "Shtenco/synergy_shhts",
+      "url": "https://github.com/Shtenco/synergy_shhts",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "network and protocol infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "networking",
+        "secure-transport",
+        "protocol"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_meta_os",
+        "Shtenco/synergy_shttps",
+        "Shtenco/synergy_net",
+        "Shtenco/synergy_ai_blockchain",
+        "Shtenco/synergy_system",
+        "Shtenco/dlp_solver"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_shttps",
+      "full_name": "Shtenco/synergy_shttps",
+      "url": "https://github.com/Shtenco/synergy_shttps",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "specification",
+      "maturity": "STUB_SPEC_ONLY",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "network and protocol infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "networking",
+        "secure-transport",
+        "protocol"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_meta_os",
+        "Shtenco/synergy_shhts",
+        "Shtenco/synergy_net",
+        "Shtenco/synergy_post_quantum_radio",
+        "Shtenco/synergy_system",
+        "Shtenco/dlp_solver"
+      ],
+      "risks": [
+        "no-executable-runtime-confirmed"
+      ]
+    },
+    {
+      "name": "synergy_skill_intelligence_repository",
+      "full_name": "Shtenco/synergy_skill_intelligence_repository",
+      "url": "https://github.com/Shtenco/synergy_skill_intelligence_repository",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "skill-registry",
+      "maturity": "CANDIDATE_RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "Strategic governed knowledge asset; 136 sources registered, 48 GitHub records checked; full ingestion not verified.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "skill-ingestion",
+        "provenance",
+        "license-triage",
+        "capability-graph"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Strategic governed knowledge asset; 136 sources registered, 48 GitHub records checked; full ingestion not verified."
+      ]
+    },
+    {
+      "name": "synergy_system",
+      "full_name": "Shtenco/synergy_system",
+      "url": "https://github.com/Shtenco/synergy_system",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "architecture-governance",
+      "node_type": "architecture-registry",
+      "maturity": "ARCHITECTURAL_MASTER",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "governance / contracts / architecture",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "registry",
+        "federation",
+        "architecture",
+        "governance"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_trademux",
+      "full_name": "Shtenco/synergy_trademux",
+      "url": "https://github.com/Shtenco/synergy_trademux",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-module",
+      "maturity": "CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "trading and analytics; consolidate overlapping products, retain differentiated research",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "market-data",
+        "quant-research",
+        "validation-or-execution",
+        "execution-planning"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_triangle_money_system",
+      "full_name": "Shtenco/synergy_triangle_money_system",
+      "url": "https://github.com/Shtenco/synergy_triangle_money_system",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "ACTIVE_EXPERIMENTAL",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow",
+        "hardnav",
+        "triangular-economy"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "synergy_turbo_linux",
+      "full_name": "Shtenco/synergy_turbo_linux",
+      "url": "https://github.com/Shtenco/synergy_turbo_linux",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-runtime",
+      "maturity": "SECURITY_BLOCKED",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "compute and runtime infrastructure",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "compute",
+        "runtime",
+        "compression-or-os"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_meta_os",
+        "Shtenco/synergy_system"
+      ],
+      "risks": [
+        "committed unencrypted SSH private key remains on main; PR #13 draft removes file on branch only; external rotation/revocation and history remediation unverified"
+      ]
+    },
+    {
+      "name": "synergy_usds",
+      "full_name": "Shtenco/synergy_usds",
+      "url": "https://github.com/Shtenco/synergy_usds",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "finance-economy",
+      "node_type": "financial-economic-module",
+      "maturity": "SECURITY_BLOCKED",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "economic system of record / payment / finance",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "economic-model",
+        "financial-protocol",
+        "value-flow"
+      ],
+      "dependencies": [
+        "Shtenco/synergy_ai_blockchain",
+        "Shtenco/synergy_system"
+      ],
+      "risks": [
+        "committed-credential-indicators",
+        "deployment-blocked"
+      ]
+    },
+    {
+      "name": "synergy.github.io",
+      "full_name": "Shtenco/synergy.github.io",
+      "url": "https://github.com/Shtenco/synergy.github.io",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "presentation",
+      "node_type": "web-portal",
+      "maturity": "PRESENTATION_CANDIDATE",
+      "portfolio_decision": "ARCHIVE-CANDIDATE",
+      "post_ai_role": "presentation artifact; retain source history, reassess active demand",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "public-web-portal",
+        "product-navigation",
+        "static-ui"
+      ],
+      "dependencies": [],
+      "risks": [
+        "frontend source does not prove backend services or production business workflows"
+      ]
+    },
+    {
+      "name": "synergychain.github.io",
+      "full_name": "Shtenco/synergychain.github.io",
+      "url": "https://github.com/Shtenco/synergychain.github.io",
+      "visibility": "private",
+      "archived": false,
+      "default_branch": "main",
+      "category": "blockchain-protocol",
+      "node_type": "protocol-runtime",
+      "maturity": "PRESENTATION_CANDIDATE",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "ledger / token protocol; one canonical authority per economic fact",
+      "audit_status": "PRIOR_REGISTRY_ONLY_SOURCE_REAUDIT_PENDING",
+      "capabilities": [
+        "smart-contracts",
+        "protocol",
+        "chain-runtime"
+      ],
+      "dependencies": [],
+      "risks": []
+    },
+    {
+      "name": "tiimeweb_synergy_exactly_once_delivery",
+      "full_name": "Shtenco/tiimeweb_synergy_exactly_once_delivery",
+      "url": "https://github.com/Shtenco/tiimeweb_synergy_exactly_once_delivery",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "delivery-semantics-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "CI covers syntax/docs only; delivery semantics require integration verification.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "idempotency",
+        "exactly-once",
+        "delivery"
+      ],
+      "dependencies": [],
+      "risks": [
+        "CI covers syntax/docs only; delivery semantics require integration verification."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_agent_long_term_memory",
+      "full_name": "Shtenco/timeweb_synergy_agent_long_term_memory",
+      "url": "https://github.com/Shtenco/timeweb_synergy_agent_long_term_memory",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "memory-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Prototype only; exact-key persistence, not semantic long-term memory.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "agent-memory",
+        "sqlite-persistence"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Prototype only; exact-key persistence, not semantic long-term memory."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_ai_infrastructure_agent",
+      "full_name": "Shtenco/timeweb_synergy_ai_infrastructure_agent",
+      "url": "https://github.com/Shtenco/timeweb_synergy_ai_infrastructure_agent",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "infrastructure-agent-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "Allowlist prototype; real sandbox execution not tested.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "allowlist",
+        "infrastructure-operations",
+        "safety"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Allowlist prototype; real sandbox execution not tested."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_backtest_oos_lab",
+      "full_name": "Shtenco/timeweb_synergy_backtest_oos_lab",
+      "url": "https://github.com/Shtenco/timeweb_synergy_backtest_oos_lab",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "trading-quant",
+      "node_type": "trading-validation",
+      "maturity": "CANDIDATE_RND",
+      "portfolio_decision": "KEEP",
+      "post_ai_role": "Keep as validation control; no live-order profitability claim.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "backtest-validation",
+        "lookahead-bias",
+        "oos-testing"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Keep as validation control; no live-order profitability claim."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_benchmark_statistics",
+      "full_name": "Shtenco/timeweb_synergy_benchmark_statistics",
+      "url": "https://github.com/Shtenco/timeweb_synergy_benchmark_statistics",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "research-other",
+      "node_type": "benchmark-validation",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Depends on upstream binary-network experiment; not independent.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "statistics",
+        "benchmark-validation",
+        "reproducibility"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Depends on upstream binary-network experiment; not independent."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_binary_neural_networks",
+      "full_name": "Shtenco/timeweb_synergy_binary_neural_networks",
+      "url": "https://github.com/Shtenco/timeweb_synergy_binary_neural_networks",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "neural-compute-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Small Digits dataset; no universal acceleration claim.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "binary-neural-networks",
+        "weight-packing"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Small Digits dataset; no universal acceleration claim."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_codebase_intelligence",
+      "full_name": "Shtenco/timeweb_synergy_codebase_intelligence",
+      "url": "https://github.com/Shtenco/timeweb_synergy_codebase_intelligence",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "code-intelligence-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "Synthetic catalogue only; no large real repository evaluation.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "repository-search",
+        "code-navigation"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Synthetic catalogue only; no large real repository evaluation."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_cpu_gpu_cost_benchmark",
+      "full_name": "Shtenco/timeweb_synergy_cpu_gpu_cost_benchmark",
+      "url": "https://github.com/Shtenco/timeweb_synergy_cpu_gpu_cost_benchmark",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "compute-cost-benchmark",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "No paid GPU cloud bills; calculator/local CPU measurements only.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "cpu-cost",
+        "gpu-cost",
+        "benchmark"
+      ],
+      "dependencies": [],
+      "risks": [
+        "No paid GPU cloud bills; calculator/local CPU measurements only."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_cpu_language_model",
+      "full_name": "Shtenco/timeweb_synergy_cpu_language_model",
+      "url": "https://github.com/Shtenco/timeweb_synergy_cpu_language_model",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "small-model-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Tiny Shakespeare short runs; not production LLM evidence.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "cpu-transformer",
+        "training-benchmark"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Tiny Shakespeare short runs; not production LLM evidence."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_fault_injection_lab",
+      "full_name": "Shtenco/timeweb_synergy_fault_injection_lab",
+      "url": "https://github.com/Shtenco/timeweb_synergy_fault_injection_lab",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "reliability-experiment",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "Local replicas only; combine evidence with recovery and retry labs, not code automatically.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "fault-injection",
+        "http-failover",
+        "retry"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Local replicas only; combine evidence with recovery and retry labs, not code automatically."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_llm_memory_lab",
+      "full_name": "Shtenco/timeweb_synergy_llm_memory_lab",
+      "url": "https://github.com/Shtenco/timeweb_synergy_llm_memory_lab",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "memory-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Synthetic retrieval; no real LLM generation proven.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "retrieval",
+        "BM25",
+        "LSA",
+        "graph-memory"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Synthetic retrieval; no real LLM generation proven."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_ml_validation_lab",
+      "full_name": "Shtenco/timeweb_synergy_ml_validation_lab",
+      "url": "https://github.com/Shtenco/timeweb_synergy_ml_validation_lab",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "research-other",
+      "node_type": "ml-validation",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Limited UCI datasets; no production validation.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "data-leakage",
+        "group-split",
+        "validation"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Limited UCI datasets; no production validation."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_multiagent_benchmark",
+      "full_name": "Shtenco/timeweb_synergy_multiagent_benchmark",
+      "url": "https://github.com/Shtenco/timeweb_synergy_multiagent_benchmark",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "multiagent-benchmark",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Cost model only; no independent live agents.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "coordination-cost",
+        "multiagent-simulation"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Cost model only; no independent live agents."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_python_cpp_performance",
+      "full_name": "Shtenco/timeweb_synergy_python_cpp_performance",
+      "url": "https://github.com/Shtenco/timeweb_synergy_python_cpp_performance",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "performance-benchmark",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Local machine measurements only.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "python",
+        "numpy",
+        "numba",
+        "cpp",
+        "benchmark"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Local machine measurements only."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_rag_quality_cost",
+      "full_name": "Shtenco/timeweb_synergy_rag_quality_cost",
+      "url": "https://github.com/Shtenco/timeweb_synergy_rag_quality_cost",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "agi-agentic",
+      "node_type": "rag-evaluation-research",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Synthetic retrieval diagnostic; no live end-to-end RAG.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "retrieval-evaluation",
+        "cost-measurement"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Synthetic retrieval diagnostic; no live end-to-end RAG."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_retry_storm_lab",
+      "full_name": "Shtenco/timeweb_synergy_retry_storm_lab",
+      "url": "https://github.com/Shtenco/timeweb_synergy_retry_storm_lab",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "research-other",
+      "node_type": "reliability-experiment",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Local HTTP experiment; benchmark only, no production SLA.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "retry-budget",
+        "bulkhead",
+        "circuit-breaker",
+        "fault-injection"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Local HTTP experiment; benchmark only, no production SLA."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_rnn_transformer_benchmark",
+      "full_name": "Shtenco/timeweb_synergy_rnn_transformer_benchmark",
+      "url": "https://github.com/Shtenco/timeweb_synergy_rnn_transformer_benchmark",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "compute-os",
+      "node_type": "model-benchmark",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "RESEARCH-ONLY",
+      "post_ai_role": "Specific bounded dataset/configuration only.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "gru",
+        "transformer",
+        "uci-har"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Specific bounded dataset/configuration only."
+      ]
+    },
+    {
+      "name": "timeweb_synergy_service_recovery",
+      "full_name": "Shtenco/timeweb_synergy_service_recovery",
+      "url": "https://github.com/Shtenco/timeweb_synergy_service_recovery",
+      "visibility": "public",
+      "archived": false,
+      "default_branch": "main",
+      "category": "protocol-transport",
+      "node_type": "recovery-experiment",
+      "maturity": "PROVISIONAL_RND",
+      "portfolio_decision": "MERGE-CANDIDATE",
+      "post_ai_role": "Local service restart experiment; not production cluster.",
+      "audit_status": "README_TRIAGED_SOURCE_PENDING",
+      "capabilities": [
+        "http-recovery",
+        "sqlite-restart"
+      ],
+      "dependencies": [],
+      "risks": [
+        "Local service restart experiment; not production cluster."
+      ]
+    }
+  ]
+}
