@@ -1836,17 +1836,17 @@
         "Shtenco/synergy_gllm_nexus"
       ],
       "risks": [
-        "PR #31 remains Draft and unmerged; 31-test suite passed before the additional bracket-in-string regression test was added",
-        "compatibility runtime is not an OS-enforced untrusted-worker sandbox; capability names are descriptive and no namespace/cgroup/seccomp isolation is established by this PR"
+        "PR #31 remains Draft and unmerged; successful tests validate compatibility-runtime behavior, not a production OS sandbox",
+        "capability names remain descriptive; this PR does not establish namespace/cgroup/seccomp isolation, cryptographic attestation or a complete service-generation supervisor"
       ],
       "default_branch": "main",
       "inventory_observed_at": "2026-11-20",
       "portfolio_decision": "KEEP",
       "post_ai_role": "compute and runtime infrastructure",
-      "audit_status": "SOURCE_AUDIT_PARTIAL_PATCHED_PR31_CI_REVALIDATION_2026-12-02",
+      "audit_status": "SOURCE_AUDIT_PARTIAL_PR31_CI_GREEN_2026-12-02",
       "observed_branch_count": 34,
       "observed_open_pr_count": 29,
-      "latest_ci_observed": "PR #31 run #46952380072 passed compileall and pytest (31 passed) on commit e8076ac0387f824557b348a874f5557aa7cd4dc; a further bracket-in-string regression test was then added on commit 713e5a310c6a8ae229dba7a9026ad913cd19390d and awaits its own run"
+      "latest_ci_observed": "PR #31 final run #46952553560 passed compileall and pytest: 32 passed in 0.50s on head 713e5a310c6a8ae229dba7a9026ad913cd19390d"
     },
     {
       "name": "synergy_metachain",
@@ -2438,17 +2438,18 @@
       ],
       "dependencies": [],
       "risks": [
-        "large active branch/PR surface: 62 branches and 50 open PRs",
-        "latest maturity gate fails before security-blocker verification; exact registry failure detail not retrieved"
+        "synergy_system/registry/SYNERGY_REPOSITORIES.json remains stale at 92 owner repos dated 2026-11-20 versus 115 in canonical Shtenco/synergy/registry/repos.json; do not confuse owner inventory with the 77-record runtime interface registry",
+        "typed-contract workflow failed on intermediate commit because Pydantic dynamic import test did not register module in sys.modules; test loader fix is on latest PR branch and requires fresh CI verification",
+        "PR #57 remains Draft; no merge or deployment authorization"
       ],
       "default_branch": "main",
       "inventory_observed_at": "2026-11-20",
       "portfolio_decision": "KEEP",
       "post_ai_role": "governance / contracts / architecture",
-      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_REGISTRY_MISMATCHES_IDENTIFIED_2026-12-02",
+      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_MATURITY_AND_SECURITY_GATES_GREEN_2026-12-02",
       "observed_branch_count": 62,
       "observed_open_pr_count": 50,
-      "latest_ci_observed": "Federation Maturity Gate #120 failed after stale hard-coded counts were removed; registry set/counter/security-status mismatches remain",
+      "latest_ci_observed": "On PR #57 head b1dca1372f85b31ac8cf4ba1507fd98185bab936, Federation Maturity Gate #46953095730 and Federation Security Gate #46953095500 passed; typed-contract test loader correction is on newer head and awaits fresh CI",
       "canonical_owner_inventory_count": 115,
       "internal_owner_inventory_count": 92,
       "interface_registry_count": 77,
