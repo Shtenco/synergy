@@ -280,3 +280,17 @@ GitHub's job-step summaries were available for the successful System and Meta-OS
 2. Review Meta-OS PR #31's code and 32-test suite, then separately resolve PR #32's cryptographic trust and OS-isolation blockers before any production claim.
 3. Split Financial OS PR #33 into reviewable canonical slices or otherwise resolve its mergeability and executed CI; re-run PR #40 tests on actual runners.
 4. Retrieve or re-run Pay System and NEXUS failures with retained logs; require exact SHA, executed tests and provider/provenance evidence before maturity upgrades.
+
+
+### Correction after direct PR #57 registry-set comparison
+
+A direct, machine-readable comparison was completed against the canonical owner registry at blob `ea5132e4a09afa1de7a1973cb59023570abf05cf` and PR #57's branch files:
+- Canonical owner registry: 115 unique `full_name` values.
+- PR #57 `SYNERGY_REPOSITORIES.json`: 115 unique `full_name` values.
+- Set difference: **0 missing, 0 extra**. The 115 owner records now match exactly on the PR branch; the earlier 92-owner mismatch is resolved in this candidate, not yet on System `main`.
+- Interface registry: 77 unique records; 41 `ADAPTER_INTEGRATED`, 36 non-integrated.
+- Federation backlog: exactly 36 unique entries and an exact set match to the 36 non-integrated interface records.
+- Security blocker registry: 5 unresolved federation-promotion blockers; exact set match to the 5 `SECURITY_BLOCKED` interface records.
+- The maturity gate code explicitly enforces the 77-interface/backlog/security set relationships and owner-registry internal count/uniqueness. It does not itself fetch or compare against the external canonical owner inventory; the 115-to-115 exact comparison above was performed separately during this audit.
+
+This provides stronger evidence for PR #57 than the prior note: the owner registry synchronization is now present and exact on the branch, and all three required CI workflows passed on its current head. The remaining gate is review/approval and merge to `main`; no merge was performed. The PR/branch naming still says “112” although the synchronized owner inventory and new map are 115, so titles/docs should be normalized before final acceptance.
