@@ -364,3 +364,23 @@ The tests added in PR #20 cover positive quantity, presence of external referenc
 
 **Disposition:** PR #20 is a useful architecture candidate, not ready to be treated as a settlement authority. Add adversarial tests and exact numeric/signature semantics before merge or production use. PR #24 should remain a documentation/audit record and must not be counted as implementation closure.
 
+
+
+### NEXUS PR #22 — BIP39 engine is a deterministic codec, not a trained neural model
+
+PR #22 (`exp/bip39-question-answer-v1`) is open Draft, mergeable at the GitHub metadata snapshot, with 14 commits and 7 changed files (+2,485 lines). Exact head: `a39ac5e0679ae197d58560b3fec21873c7e408c1`.
+
+Source review:
+- `engine.py` hashes the exact question UTF-8 bytes with SHA-256, uses the 256-bit digest as BIP39 entropy, appends the standard 8-bit BIP39 checksum, and encodes 24 11-bit indices using the pinned official English wordlist SHA-256.
+- The decoder reconstructs the entropy and verifies the BIP39 checksum. The tests include the official zero-entropy vector, exact UTF-8 handling, whitespace/Unicode distinctions, wordlist digest pinning, checksum rejection and round-trip checks.
+- The engine itself is deterministic ordinary Python code. It is not a transformer, does not learn a question-to-mnemonic mapping, and cannot infer a question from the mnemonic. The mnemonic can recover the 256-bit SHA-256 digest, not the original arbitrary-length question.
+- `generate_dataset.py` creates synthetic tool-use examples; the README explicitly says training has not been run and the generated corpus is not a replacement for executing the codec.
+- The README correctly states that question-derived mnemonics are not secure wallet seeds. Since the input question may be guessable and the output deterministic, it must never be used as a wallet backup or source of funds.
+
+Validation evidence:
+- The PR's BIP39 Engine workflow and both contract-security matrix jobs are failed on exact head `a39ac5e...`.
+- Job summaries do not expose executed steps; the older job-log endpoint was unavailable in this audit. Therefore the current CI failure cannot be attributed to a particular assertion, and no successful exact-head test run is evidenced.
+- The nine local unit tests in the PR are useful codec tests, but they do not demonstrate any learned model accuracy or 100% generalization.
+
+**Disposition:** retain as a deterministic BIP39 codec/tool adapter candidate. Keep it strictly separate from model training and from wallet/key generation. Before promotion, obtain an exact-head run with visible executed test steps and pass the independent contract-security workflow. If the objective is neural tool selection, train/evaluate only the routing/formatting layer and always call the deterministic codec for the cryptographic transformation.
+
