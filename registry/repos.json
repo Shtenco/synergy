@@ -2443,7 +2443,8 @@
         "77 interface records are a separate runtime-interface scope; do not equate 115 owner repositories with 115 integrated runtime services",
         "PR #57 remains Draft, is 28 commits ahead and 2 behind main; rerun all gates after syncing current main before considering merge",
         "PR #57 title/body still describes a 112-repository census while its current owner inventory and 2026-12-02 associative map contain 115 nodes and 230 proposed edges; reconcile PR metadata before merge",
-        "five unresolved promotion-blocking security findings remain in the branch security registry; green consistency gate confirms registry consistency, not remediation or clearance"
+        "five unresolved promotion-blocking security findings remain in the branch security registry; green consistency gate confirms registry consistency, not remediation or clearance",
+        "current synergy_system/main maturity gate hard-codes 91 owner and 75 interface records, while main registries contain 92 and 77; static comparison predicts an immediate owner-count failure until PR #57's dynamic consistency checks are synchronized and merged"
       ],
       "default_branch": "main",
       "inventory_observed_at": "2026-11-20",
