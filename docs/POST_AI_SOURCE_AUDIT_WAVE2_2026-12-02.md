@@ -344,3 +344,23 @@ The latest exact-head Python 3.11/3.12 runs fail before runner steps (`runner_id
 - Financial OS PR #33: do not merge as one unit; diverged, non-mergeable and lacking executed current-head tests.
 - Financial OS PR #40: retain as a narrow security hardening candidate, but re-run tests on actual runners and close external evidence/idempotency gaps.
 - No PR was merged, closed, retargeted or force-pushed; no production or financial state was changed.
+
+
+### Pay System PR #20 / #24 — settlement outbox design is useful, but numeric and signature gates are insufficient
+
+Current observed PR state:
+- PR #20 `federation-v3-domain-expansion`, head `297a91fa58351e7535a6ecb279d8ec25af84aa3d`, 11 commits, 5 changed files, +554 lines; open, non-Draft, GitHub reports mergeable.
+- Exact-head CI run `44674769343` and Solidity run `44674769350` are failed. Their job-log storage is unavailable (`BlobNotFound`); the job summaries do not expose executed step results. No passing execution evidence is available.
+- PR #24 is an open Draft with 32 commits but only one changed file: `docs/audits/PAY_SYSTEM_SETTLEMENT_AUDIT_2026-11-11.md` (+1,130 lines). It is an audit artifact, not an implementation or a regression-test suite.
+
+Static review of PR #20's new `federation_contracts.py` and `federation_outbox.py` found concrete pre-merge hardening requirements:
+1. Monetary and quantity fields use binary `float` (`gross_amount`, `fees`, `net_amount`, `amount`, `quantity`, `max_total_cost`). Use canonical decimal strings / Decimal at contract boundaries and integer minor units where the asset scale is fixed; SQLite `REAL` is not an exact accounting representation.
+2. Numeric validation checks comparisons such as `value < 0` or `value <= 0`, but does not reject NaN/infinity explicitly. NaN can pass ordinary comparison-based positivity checks. Validate `math.isfinite` for floats as an immediate guard, then replace floats with exact decimal/integer representations.
+3. `SettlementEvidence` checks a non-empty external reference for SETTLED/PARTIAL and non-negative fees, but does not enforce gross/net/fee conservation (`gross = fees + net`), positive/finite amounts, asset normalization, or timezone-aware settlement time.
+4. The outbox docstring calls the event “signed”, but the implementation shown checks only `SHA-256(event_bytes) == expected_event_hash`. A caller-provided hash is not signature verification and does not authenticate an event producer. Add a signature envelope, pinned trust roots, key rotation/revocation and signer-to-provider identity binding before treating the event as trusted.
+5. The SQLite transaction/outbox itself is a useful atomicity/idempotency pattern: it commits settlement facts and an outbox row together, rejects conflicting replay and includes an injected crash rollback test. Keep this primitive, but do not promote it to authoritative settlement until the preceding financial and cryptographic checks are addressed.
+
+The tests added in PR #20 cover positive quantity, presence of external reference, typed budget payload, atomic commit, crash rollback, idempotent replay and event-hash mismatch. They do not cover NaN/infinity, precision loss, gross/net mismatch, timestamp validity, signature verification, key revocation or provider identity. The exact-head CI did not provide executed test results in this audit.
+
+**Disposition:** PR #20 is a useful architecture candidate, not ready to be treated as a settlement authority. Add adversarial tests and exact numeric/signature semantics before merge or production use. PR #24 should remain a documentation/audit record and must not be counted as implementation closure.
+
