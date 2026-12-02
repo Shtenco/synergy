@@ -384,3 +384,16 @@ Validation evidence:
 
 **Disposition:** retain as a deterministic BIP39 codec/tool adapter candidate. Keep it strictly separate from model training and from wallet/key generation. Before promotion, obtain an exact-head run with visible executed test steps and pass the independent contract-security workflow. If the objective is neural tool selection, train/evaluate only the routing/formatting layer and always call the deterministic codec for the cryptographic transformation.
 
+
+
+### TURBO Linux SSH key incident — current-tree removal verified; credential response remains unverified
+
+A fresh recursive tree check of `synergy_turbo_linux/main` (82 entries, not truncated) found no `Linux Ubuntu.ppk`, `.pem`, `.key`, `id_rsa` or `id_ed25519` artifact. The incident report identifies the historical blob as an unencrypted PuTTY private key and explicitly says rotation/revocation, unauthorized-use review and history remediation are not proven.
+
+Git history confirms:
+- original upload commit: `49e0de3aaa6282682b528f5fc99f98b11ebd7bda` (2026-02-24);
+- removal from current main tree: `c5ee1119369cd90c9ff23b346a405ac3e8bc6cad` (2026-11-21);
+- the file's historical blob remains part of reachable Git history unless history is separately rewritten;
+- PR #13 (`security/remove-committed-ssh-private-key-20260904`) is **closed, unmerged**. It must not be cited as the mechanism that changed main.
+
+This corrects the earlier wording that the private key was still present in the current main tree. Current-tree removal is verified. The security blocker remains until the old public key is confirmed revoked on every target, replacement credentials are installed, dependent credentials/logs are reviewed, and a human-approved history-remediation decision is completed. Do not print or copy the private-key bytes into audit reports or chat.
