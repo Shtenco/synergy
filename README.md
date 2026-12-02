@@ -15,6 +15,11 @@ A focused source/branch/PR/CI audit now covers seven strategic repositories: Fin
 
 The machine-readable registry now records wave-2 evidence for these repositories. This is a partial audit, not a production-readiness certification; no repositories or branches were merged, deleted or archived.
 
+## Source audit wave 3 — 2026-12-02
+
+Wave 3 supersedes the earlier CI observations for Meta-OS PR #31 and System PR #57 with exact-head passing evidence. Both changes remain unmerged; System PR #57 must sync with current `main` and rerun CI before merge.
+- [Post-AI source audit — Wave 3](docs/POST_AI_SOURCE_AUDIT_WAVE3_2026-12-02.md)
+
 ## Branch ancestry and decision ledger — 2026-11-20
 
 Fresh GitHub `compare_commits(main, branch)` checks have been performed for **207 / 1,202 non-main branch refs** in the current incremental pass. The remaining 995 are explicitly pending; no inference is made for unchecked branches.
