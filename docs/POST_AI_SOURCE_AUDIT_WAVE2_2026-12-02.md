@@ -294,3 +294,53 @@ A direct, machine-readable comparison was completed against the canonical owner 
 - The maturity gate code explicitly enforces the 77-interface/backlog/security set relationships and owner-registry internal count/uniqueness. It does not itself fetch or compare against the external canonical owner inventory; the 115-to-115 exact comparison above was performed separately during this audit.
 
 This provides stronger evidence for PR #57 than the prior note: the owner registry synchronization is now present and exact on the branch, and all three required CI workflows passed on its current head. The remaining gate is review/approval and merge to `main`; no merge was performed. The PR/branch naming still says “112” although the synchronized owner inventory and new map are 115, so titles/docs should be normalized before final acceptance.
+
+
+## Follow-up verification — 2026-12-02 21:07 UTC
+
+### System PR #57: branch is green; main is still red; PR narrative is stale
+
+Current branch head `5409e88c23c485c7d2619f5384323184f9539326` has successful Federation Maturity Gate, Federation Security Gate, Typed Contracts, and Federation validation runs. The direct 115-record set comparison above remains exact.
+
+However, the same-time push run on `main` at `455160ee87f08380c3a95ed022b8bbe69e7ec55a` failed in an executed runner. Its exact log is:
+`OWNER INVENTORY GATE: FAIL 92 92`.
+The gate fails before checking interface/backlog/security registries. Thus PR #57 fixes this owner-inventory failure on its branch; main has not received that fix.
+
+PR #57's current title/body remain stale:
+- title still says “112 repositories”;
+- body says the canonical inventory was 92 plus 20 newly discovered, despite the branch now carrying 115 and exact canonical set equality;
+- body still reports the maturity gate as failing on the old registry-consistency blockers, despite the current branch's three relevant gate workflows succeeding.
+The PR is still Draft/Open. Its branch name also retains “112”. Before merge, revise title/body and date-scoped docs to describe 115 owner repositories, 77 interfaces, 39 contracts, and the actual successful exact-head checks. Do not imply that main is green.
+
+### Financial OS PR #33: large, diverged canonicalization branch; no current executed test evidence
+
+Live GitHub metadata:
+- PR #33 head `11e692e71a01bc50ea8e68cd04f8083844a0070d`, branch `feat/distribution-available-capacity-v4-refund-restored-20260828`, last updated 2026-11-20.
+- Base at PR creation `8577ac3da6515695afd7f15c14837dbe506357d6`; current main is `ee8a965a034d84e98e524e62e1ba74d43b2003dc`.
+- GitHub compare from current main to PR head reports **444 commits ahead and 24 behind**; compare status `diverged`. GitHub reports `mergeable=false`.
+- Changed-file inventory: 365 files: 34 workflows, 36 config files, 42 docs, 21 fixtures, 61 JSON schemas, 84 Python package modules and 85 tests.
+
+The PR does contain substantial useful reference implementation: deterministic ledger-event/close/Merkle-proof code, settlement receipt v2, revenue recognition v2, requirement/schema registries and a broad test suite. But it is not safe to equate file count or test count with verified canonical readiness.
+
+Specific review boundaries:
+1. The core journal's `AppendOnlyJournal` is an in-memory Python object with an in-process list and event-ID set. Its own docstring calls it a minimal append-only event journal. It does not itself provide durable storage, tamper-evident persistence, transactional commit or external evidence authentication.
+2. The settlement receipt v2 consumer checks strict shape, canonical digest, typed fields and lineage. A content digest proves payload integrity relative to that digest; it does not independently prove the referenced bank, broker, PSP or chain event occurred. The code/docs explicitly leave external producer authentication and independent receipt verification to upstream trust boundaries.
+3. The schema history contains overlays `schema_registry_v1.json` through `schema_registry_v31.json`. Named test modules exist for v2-v8; the generic registry-integrity test reads v1. No dedicated v9-v31 chain/overlay tests were present in the 85-file test inventory. This is a validation gap to close before treating the full append-only schema lineage as mechanically verified.
+4. Two latest observed workflows on the exact PR head — `canonical-core-ci` run `44673594162` and `distribution-available-capacity-v4` run `44673594230` — are marked failed, but the GitHub job summaries return zero steps and the log endpoint returns storage `BlobNotFound`. Therefore the tests were not evidenced as executed; do not infer a code-level failure or a pass.
+5. PR #33's 444-ahead/24-behind divergence and mergeability=false require reconciliation against current main and reviewable slices, not blind merging of the entire branch.
+
+Recommendation: preserve PR #33 as a source/provenance bundle for now. Extract small canonical promotion slices (core accounting/ledger; settlement evidence boundary; schema registry; distribution capacity) with exact parent SHAs, focused CI that actually executes, and explicit owner approval. No merge or code change was made in this pass.
+
+### Financial OS PR #40: security contract improvement, execution evidence still absent
+
+PR #40 is based on current main and adds a strict recognition contract requiring settled status, JSON boolean reconciliation and an empty reconciliation-break list, plus finite decimals, balanced per-asset journal entries and timezone-aware timestamps. Its security-boundary document correctly states that this is not enough for production: producer authentication, external receipt verification, settlement-event ID binding, duplicate/idempotent recognition and legal ownership remain unresolved.
+
+The latest exact-head Python 3.11/3.12 runs fail before runner steps (`runner_id=0`; no executed steps). Thus the code change is promising but currently **unverified by CI**, not a demonstrated test failure and not a demonstrated pass.
+
+### Updated decision
+
+- System PR #57: candidate for review/merge only after correcting its stale narrative; main remains blocked by the 92-owner inventory gate.
+- Meta-OS PR #31: 32 tests pass on its exact head; PR #32 and production isolation remain separate security work.
+- Financial OS PR #33: do not merge as one unit; diverged, non-mergeable and lacking executed current-head tests.
+- Financial OS PR #40: retain as a narrow security hardening candidate, but re-run tests on actual runners and close external evidence/idempotency gaps.
+- No PR was merged, closed, retargeted or force-pushed; no production or financial state was changed.
