@@ -173,3 +173,55 @@ Do not merge these authorities into a single "super-agent" or root process.
 - Some job log archives were unavailable; where only step summaries were returned, the failing test/assertion is not inferred.
 - No production endpoint, live payment, custody, customer deployment, host isolation boundary or external settlement was independently exercised.
 - No repository was merged, deleted, archived, or deployed.
+
+
+## Follow-up verification — 2026-12-02 19:30 UTC
+
+This section supersedes ambiguous statements in the first Wave 2 draft where later log inspection provided more precise evidence.
+
+### Meta-OS: one real regression isolated and fixed on PR #31 branch
+
+The earlier failed run #46913600223 reported 30 passed / 1 failed. The initial failure was a test-fixture defect: the test used an incomplete manifest, so the parser stopped at required-field validation before testing deep nesting. PR #31 corrected that fixture, but the next run #46924752252 then exposed a real gap: Python's JSON decoder accepted the 1,200-level nested array, so the test's expected rejection did not occur.
+
+A bounded pre-parser nesting scan was added to `runtime/orchestrator.py` on the existing PR #31 branch. It counts structural brackets outside quoted JSON strings and rejects nesting above 64 levels with a controlled `ManifestError`. A second regression test ensures bracket characters inside string values do not count as structural nesting.
+
+Validation progression:
+- Run #46952001346: compile failed because the first patch emitted a malformed backslash comparison. This was caught by compileall before tests.
+- Run #46952188961: compile passed; 30 passed / 1 failed because the test expected the old error wording. The controlled depth rejection itself worked.
+- The error wording was aligned with the established test contract.
+- A final additional test for brackets inside strings was added on the same PR branch. Its new run is pending/awaiting result at the time this document is written; do not yet claim the expanded 32-test suite passes.
+- PR #31 remains Draft and unmerged. Even after CI passes, this is a Linux compatibility runtime, not a production isolation sandbox.
+
+PR: https://github.com/Shtenco/synergy_meta_os/pull/31
+
+### System federation gate: exact registry discrepancies
+
+The PR #57 branch has removed the stale hard-coded counts (91 owner repos and 75 interface repos). The current gate then reaches deeper consistency checks. A direct comparison of the branch registries found:
+
+- Interface registry: 77 entries, declared 77.
+- ADAPTER_INTEGRATED: 41 entries.
+- Non-integrated interface set: 36 entries.
+- Federation backlog: 33 entries, but its counters claim 42 integrated and 33 non-integrated.
+- Four non-integrated repositories are missing from the backlog:
+  - `Shtenco/shtenco_multi_threaded_trading_robot_with_machine_learning_python`
+  - `Shtenco/synergy_hierarchical_cognitive_memory_architecture`
+  - `Shtenco/synergy_long_term_harness`
+  - `Shtenco/synergy_turbo_linux`
+- One backlog entry is stale/renamed: `Shtenco/multi_threaded_trading_robot_with_machine_learning_python`; the interface registry contains the `shtenco_`-prefixed repository instead.
+- Security blockers marked `federation_promotion_blocked=true` contain five unresolved repositories, while only three are marked `SECURITY_BLOCKED` in the interface registry. The two exceptions are `synergy_ai_trade_terminal` (currently `EXTERNAL_RUNTIME_PENDING`) and `synergy_hierarchical_cognitive_memory_architecture` (currently `ARCHITECTURAL_ONLY`).
+
+These are registry consistency issues, not runtime integration failures. The two `ARCHITECTURAL_ONLY` entries are explicitly classified, but the current maturity gate rejects that status after a full maturity audit. The gate policy needs an explicit decision: either these entries are accepted as terminal non-runtime/architecture-only classifications with no promotion claim, or they must be reclassified and receive backlog/security treatment. Do not simply weaken the gate to force green.
+
+Important freshness gap: `synergy_system/registry/SYNERGY_REPOSITORIES.json` still declares 92 owner repositories (dated 2026-11-20), while the canonical `Shtenco/synergy/registry/repos.json` now contains 115. PR #57's description refers to a 112-repository pass, but its current branch's owner registry still contains 92 records. The system gate checks only internal count consistency, not freshness against the canonical 115-owner inventory. A separate, controlled registry-sync change is required; owner repositories must not be mistaken for runtime interfaces.
+
+PR: https://github.com/Shtenco/synergy_system/pull/57
+
+### Financial OS: clarify CI state and promotion gate
+
+- PR #33 is still Draft, and GitHub currently reports `mergeable=false`. Its exact head SHA is `11e692e71a01bc50ea8e68cd04f8083844a0070d`. The two associated workflows (`canonical-core-ci` and `distribution-available-capacity-v4`) are failed. Job-log retrieval was unavailable in this pass, so the underlying assertion or runner failure is not inferred.
+- PR #40 is Draft and GitHub reports `mergeable=true`, but its workflow is failed. Its own PR description states that jobs had `runner_id=0`, no runner name and zero executed steps. Therefore the Python 3.11/3.12 contract tests did **not** execute; the failure is infrastructure-level, not evidence of test assertions failing.
+- PR #40's code changes materially strengthen the recognition boundary (mandatory SETTLED evidence, exact boolean `reconciled=true`, explicit empty reconciliation breaks, finite journal amounts/NAV deltas and timezone-aware recognition). Its own limitations remain: no producer authentication, no independent receipt verification, no event-ID binding, no idempotency/duplicate recognition, no proof of legal ownership and no distribution authority.
+
+Do not describe PR #40 as having failed Python tests; describe it as **CI unable to allocate a runner / tests not executed**. Do not promote PR #33 until its mergeability and failed workflows are resolved on the exact candidate SHA.
+
+PRs: https://github.com/Shtenco/synergy_financial_os/pull/33 · https://github.com/Shtenco/synergy_financial_os/pull/40
