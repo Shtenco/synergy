@@ -2,6 +2,12 @@
 
 **Каноническая точка входа в экосистему Shtenco / SYNERGY.** Этот репозиторий хранит owner inventory, карту доменов, ссылки на архитектурные и экономические досье, а также сводные реестры веток, PR и интеграционных доказательств. Исходники и история каждого продукта остаются в самостоятельных репозиториях.
 
+## Live owner inventory — 2026-12-02
+
+**115 / 115 repositories** were found in the authenticated owner search (`user:Shtenco`, pages 1–2) and reconciled into [`registry/repos.json`](registry/repos.json). The previous 92-repository / 1,294-branch governance snapshot below is historical and must not be treated as the current branch inventory. The 23 newly registered repositories still require full branch, source, dependency, PR and CI audit.
+
+The provisional post-AI portfolio decision matrix is available in [`registry/POST_AI_PORTFOLIO_DECISIONS_2026-12-02.json`](registry/POST_AI_PORTFOLIO_DECISIONS_2026-12-02.json), with methodology and limitations in [`docs/POST_AI_PORTFOLIO_AUDIT_2026-12-02.md`](docs/POST_AI_PORTFOLIO_AUDIT_2026-12-02.md). Decisions are non-destructive and do not authorize repository merges or archival.
+
 ## Branch ancestry and decision ledger — 2026-11-20
 
 Fresh GitHub `compare_commits(main, branch)` checks have been performed for **207 / 1,202 non-main branch refs** in the current incremental pass. The remaining 995 are explicitly pending; no inference is made for unchecked branches.
@@ -29,7 +35,7 @@ Priority branch decisions and the complete evidence ledger:
 - [Machine-readable Pay System + AI Financial audit](registry/PAY_SYSTEM_AI_FINANCIAL_PR_CI_AUDIT_2026-11-20.json)
 
 Decision semantics: `KEEP` protects canonical or identical refs; `DEVELOP` applies to ahead/diverged work; `ARCHIVE-CANDIDATE` is review-only for behind-only refs and requires checking PRs, tags, releases, deployments and external references; `MERGE-READY` requires a non-draft PR, no conflicts, successful exact-HEAD CI with visible test/build steps, resolved stack dependencies and review approval. No destructive branch operation was performed.
-## Live governance snapshot — 2026-11-20
+## Historical governance snapshot — 2026-11-20
 
 **Snapshot source:** authenticated GitHub owner inventory and live GitHub REST branch endpoints. This is a point-in-time evidence set, not a claim that all code is production-ready.
 
