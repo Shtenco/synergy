@@ -1836,17 +1836,18 @@
         "Shtenco/synergy_gllm_nexus"
       ],
       "risks": [
-        "PR #31 remains Draft and unmerged; successful tests validate compatibility-runtime behavior, not a production OS sandbox",
-        "capability names remain descriptive; this PR does not establish namespace/cgroup/seccomp isolation, cryptographic attestation or a complete service-generation supervisor"
+        "PR #31 remains Draft and unmerged; successful tests validate development compatibility-runtime behavior, not a production OS sandbox",
+        "capability names remain descriptive; no namespace/cgroup/seccomp isolation, cryptographic attestation or complete service-generation supervisor",
+        "PR #32 separately proposes fail-closed security hardening but its last recorded checks failed before runner allocation; do not treat it as validated"
       ],
       "default_branch": "main",
       "inventory_observed_at": "2026-11-20",
       "portfolio_decision": "KEEP",
       "post_ai_role": "compute and runtime infrastructure",
-      "audit_status": "SOURCE_AUDIT_PARTIAL_PR31_CI_GREEN_2026-12-02",
+      "audit_status": "SOURCE_AUDIT_PARTIAL_PR31_COMPILE_AND_32_TESTS_GREEN_2026-12-02",
       "observed_branch_count": 34,
       "observed_open_pr_count": 29,
-      "latest_ci_observed": "PR #31 final run #46952553560 passed compileall and pytest: 32 passed in 0.50s on head 713e5a310c6a8ae229dba7a9026ad913cd19390d"
+      "latest_ci_observed": "PR #31 run #46952553560 on head 713e5a310c6a8ae229dba7a9026ad913cd19390d: compileall passed; pytest 32 passed in 0.50s. PR remains Draft and unmerged."
     },
     {
       "name": "synergy_metachain",
@@ -2438,25 +2439,27 @@
       ],
       "dependencies": [],
       "risks": [
-        "synergy_system/registry/SYNERGY_REPOSITORIES.json remains stale at 92 owner repos dated 2026-11-20 versus 115 in canonical Shtenco/synergy/registry/repos.json; do not confuse owner inventory with the 77-record runtime interface registry",
-        "typed-contract workflow failed on intermediate commit because Pydantic dynamic import test did not register module in sys.modules; test loader fix is on latest PR branch and requires fresh CI verification",
-        "PR #57 remains Draft; no merge or deployment authorization"
+        "main still contains 92-record internal owner inventory dated 2026-11-20; PR #57 branch reconciles it to 115 and exactly matches Shtenco/synergy/registry/repos.json",
+        "77 interface records are a separate runtime-interface scope; do not equate 115 owner repositories with 115 integrated runtime services",
+        "PR #57 remains Draft, is 28 commits ahead and 2 behind main; rerun all gates after syncing current main before considering merge",
+        "PR #57 title/body still describes a 112-repository census while its current owner inventory and 2026-12-02 associative map contain 115 nodes and 230 proposed edges; reconcile PR metadata before merge",
+        "five unresolved promotion-blocking security findings remain in the branch security registry; green consistency gate confirms registry consistency, not remediation or clearance"
       ],
       "default_branch": "main",
       "inventory_observed_at": "2026-11-20",
       "portfolio_decision": "KEEP",
       "post_ai_role": "governance / contracts / architecture",
-      "audit_status": "SOURCE_AUDIT_PARTIAL_WAVE2_MATURITY_AND_SECURITY_GATES_GREEN_2026-12-02",
+      "audit_status": "SOURCE_AUDIT_PARTIAL_PR57_FEDERATION_AND_SECURITY_GATES_GREEN_2026-12-02",
       "observed_branch_count": 62,
       "observed_open_pr_count": 50,
-      "latest_ci_observed": "On PR #57 head b1dca1372f85b31ac8cf4ba1507fd98185bab936, Federation Maturity Gate #46953095730 and Federation Security Gate #46953095500 passed; typed-contract test loader correction is on newer head and awaits fresh CI",
+      "latest_ci_observed": "PR #57 head 5409e88c23c485c7d2619f5384323184f9539326: Federation Maturity Gate #46954879311 PASS; Federation Security Gate #46954879150 PASS; Typed Contracts #46954878902 PASS; Validate Federation #46954878789 PASS. All are PR checks, not main.",
       "canonical_owner_inventory_count": 115,
       "internal_owner_inventory_count": 92,
       "interface_registry_count": 77,
       "contract_registry_count": 39,
       "interface_integrated_count": 41,
       "interface_non_integrated_count": 36,
-      "federation_backlog_entries": 33,
+      "federation_backlog_entries": 36,
       "unresolved_federation_registry_mismatches": [
         "backlog missing four non-integrated repositories: shtenco_multi_threaded_trading_robot_with_machine_learning_python, synergy_hierarchical_cognitive_memory_architecture, synergy_long_term_harness, synergy_turbo_linux",
         "backlog contains stale name multi_threaded_trading_robot_with_machine_learning_python instead of shtenco_multi_threaded_trading_robot_with_machine_learning_python",
