@@ -95,3 +95,8 @@ Links: [PR #57](https://github.com/Shtenco/synergy_system/pull/57) · [maturity 
 ## Evidence limitations
 
 All CI claims above are tied to exact branch heads and run IDs. They do not certify the current default branches or production deployment. No secret values were accessed or reproduced in this report. No live payment, customer workload, isolated worker or production node was exercised.
+
+
+## Additional main-branch blocker found during final verification
+
+The current `synergy_system/main` gate itself is still stale: its script hard-codes 91 owner repositories and 75 interface repositories, while the current main registries contain 92 owner records and 77 interface records. The gate will fail at the owner-inventory check before reaching the deeper checks. This is a static source/data comparison; no fresh workflow run on current `main` was triggered in this audit. PR #57 changes the checks to compare actual counts with each registry's declared count and uniqueness, and its branch passes. This makes syncing and merging the PR's gate fix particularly important.
